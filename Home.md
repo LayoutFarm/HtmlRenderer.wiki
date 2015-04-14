@@ -1,6 +1,6 @@
 Hello !
 
-![debugview](s01.png)
+![debugview](/s01.png)
 
 I forked this project from https://github.com/ArthurHub/HTML-Renderer (thank you so much)
 
