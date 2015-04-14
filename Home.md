@@ -1,7 +1,5 @@
 Hello !
 
-![debugview](imgs/s01.png)
-
 I forked this project from https://github.com/ArthurHub/HTML-Renderer (thank you so much)
 
 I added some features
