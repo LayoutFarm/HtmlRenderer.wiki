@@ -8,7 +8,7 @@
 ![table](table.png)
 
 4. css position: absolute
-![abs](abs.png)
+![abs](abs_pos.png)
 
 5. css position: relative
 ![relative_pos](relative_pos.png)
