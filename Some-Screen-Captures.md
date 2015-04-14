@@ -1,2 +1,5 @@
-1. debug view screen
-![view1](s01.png)
+1. classic HTML-Renderer 
+![classic HTML-Renderer](s02.png)
+
+2. debug view screen
+![debug view screen](s01.png)
