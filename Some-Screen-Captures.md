@@ -7,13 +7,13 @@
 3. table
 ![table](table.png)
 
-4. position: absolute
+4. position  absolute
 ![abs](abs_pos.png)
 
-5. position: relative
+5. position relative
 ![relative_pos](relative_pos.png)
 
-6. position: fixed
+6. position fixed
 ![fixed_pos](fixed_pos.png)
 
 7. css overflow
