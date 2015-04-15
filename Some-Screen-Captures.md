@@ -4,23 +4,32 @@
 2. debug view screen
 ![debug view screen](s01.png)
 
-3. table
+### html elements
+1. table
 ![table](table.png)
 
-4. position  absolute
-![abs](abs_pos.png)
-
-5. position relative
-![relative_pos](relative_pos.png)
-
-6. position fixed
-![fixed_pos](fixed_pos.png)
-
-7. css overflow
-![content_overflow](content_overflow.png)
-
-8. canvas mini agg
+2. mini agg canvas
 ![canvas_mini_agg](canvas_mini_agg.png)
 
-9. html and svg
+3. html and svg
 ![html_svg](html_svg.png)
+
+### css
+1. position:absolute
+![abs](abs_pos.png)
+
+2. position:relative
+![relative_pos](relative_pos.png)
+
+3. position:fixed
+![fixed_pos](fixed_pos.png)
+
+4. overflow: scroll, hidden
+![content_overflow](content_overflow.png)
+
+5. display:inline-block , and selection
+![inline_block_and_selection](inline_block_and_selection.png)
+
+6. simple shadow
+![box_shadow](box_shadow.png)
+
