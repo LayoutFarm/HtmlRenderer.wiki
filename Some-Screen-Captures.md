@@ -14,6 +14,13 @@
 3. html and svg
 ![html_svg](html_svg.png)
 
+4. textbox (with cursor) , 
+this is RenderBase textbox (not platform's textbox)
+![texbox](textbox.png)
+
+5. textbox  with suggestion, support multiline
+![textbox_with_suggestion](textbox_with_suggestion.png)
+
 ### css
 1. position:absolute
 ![abs](abs_pos.png)
