@@ -37,9 +37,11 @@ this is RenderBase textbox (not platform's textbox)
 5. display:inline-block , and selection
 ![inline_block_and_selection](inline_block_and_selection.png)
 
-6. simple shadow
+6. display:flex, (compare with FireFox37 on the right)
+![simple_flex](simple_flex.png)
+
+7. simple shadow
 ![box_shadow](box_shadow.png)
 
-7. simle flex, (compare with FireFox37 on the right)
-![simple_flex](simple_flex.png)
+
 
