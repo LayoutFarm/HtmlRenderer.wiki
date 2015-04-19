@@ -40,3 +40,6 @@ this is RenderBase textbox (not platform's textbox)
 6. simple shadow
 ![box_shadow](box_shadow.png)
 
+7. simle flex, (compare with FireFox37 on the right)
+![simple_flex](simple_flex.png)
+
