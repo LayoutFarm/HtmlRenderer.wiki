@@ -21,6 +21,11 @@ this is RenderBase textbox (not platform's textbox)
 5. textbox  with suggestion, support multiline
 ![textbox_with_suggestion](textbox_with_suggestion.png)
 
+6. input type='text'  with placeholder ,
+(before input text ,see 'hello!',
+and a then after input text)
+![input_text1](input_text1.png)
+
 ### css
 1. position:absolute
 ![abs](abs_pos.png)
