@@ -1,4 +1,4 @@
-https://developers.whatwg.org/syntax.html#syntax
+from https://developers.whatwg.org/syntax.html#syntax (2015-04-24)
 
 17 The HTML syntax
 
