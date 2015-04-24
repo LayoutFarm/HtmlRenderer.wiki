@@ -14,4 +14,4 @@ git checkout -b new_branch_name specific_commit_id
 
 4) website
 
-http://prepare.github.io/LayoutFarm
+http://prepare.github.io/HTML-Renderer/
