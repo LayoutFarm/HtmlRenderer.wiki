@@ -2,16 +2,39 @@ note: from source folder of HTML-Renderer
 
 1) to push source from one local repo to remote repo
 
-git push git@github.com:prepare/LayoutFarm +v1.7:master
+     git push git@github.com:prepare/LayoutFarm +v1.7:master
 
 2) to delete previous push
 
-git push git@github.com:prepare/LayoutFarm +first_7_digit_of_commit_id^:master
+     git push git@github.com:prepare/LayoutFarm +first_7_digit_of_commit_id^:master
 
 3) to branch from specific commit
 
-git checkout -b new_branch_name specific_commit_id
+     git checkout -b new_branch_name specific_commit_id
 
-4) website
 
+-----
+from http://nvie.com/posts/a-successful-git-branching-model/
+
+Incorporating a finished feature on develop
+
+Finished features may be merged into the develop branch definitely add them to the upcoming release:
+
+Switched to branch 'develop'
+
+     $ git checkout develop
+
+merge,left 'tracking history' behind, (not 'plain' merge)
+
+     $ git merge --no-ff myfeature
+
+delete merged branch
+
+     $ git branch -d myfeature
+
+push
+
+     $ git push origin develop
+
+-------
 http://prepare.github.io/HTML-Renderer/
