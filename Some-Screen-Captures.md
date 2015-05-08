@@ -48,5 +48,6 @@ and a then after input text)
 7. simple shadow
 ![box_shadow](box_shadow.png)
 
-
+8.float
+![floatBox](floatBox1.png)
 
