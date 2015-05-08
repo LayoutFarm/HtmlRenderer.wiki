@@ -48,6 +48,7 @@ and a then after input text)
 7. simple shadow
 ![box_shadow](box_shadow.png)
 
-8.float
+8.float,
+FireFox37 (top), our HtmlRenderer(bottom)
 ![floatBox](floatBox1.png)
 
