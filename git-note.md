@@ -12,6 +12,9 @@ note: from source folder of HTML-Renderer
 
      git checkout -b new_branch_name specific_commit_id
 
+4) to disable fast forward merge
+    
+     git config --global merge.ff false
 
 -----
 from http://nvie.com/posts/a-successful-git-branching-model/
