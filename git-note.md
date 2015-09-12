@@ -16,6 +16,10 @@ note: from source folder of HTML-Renderer
     
      git config --global merge.ff false
 
+5) To delete a local branch
+
+     git branch -d the_local_branch
+
 -----
 from http://nvie.com/posts/a-successful-git-branching-model/
 
