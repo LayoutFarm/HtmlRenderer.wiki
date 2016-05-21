@@ -44,4 +44,16 @@ push
      $ git push origin develop
 
 -------
+from http://stackoverflow.com/questions/9589814/how-do-i-force-git-pull-to-overwrite-everything-on-every-pull
+
+Force sync with server
+
+      git fetch origin master
+      git reset --hard FETCH_HEAD
+      git clean -df
+
+where 'master' is a branch name you want to sync
+
+
+
 http://prepare.github.io/HTML-Renderer/
