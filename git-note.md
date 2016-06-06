@@ -54,6 +54,11 @@ Force sync with server
 
 where 'master' is a branch name you want to sync
 
+---------
+force clone specific commit
+        git clone  URL
+        cd  PROJECT_NAME
+        git reset --hard  SHA1
 
 
 http://prepare.github.io/HTML-Renderer/
