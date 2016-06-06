@@ -49,16 +49,17 @@ from http://stackoverflow.com/questions/9589814/how-do-i-force-git-pull-to-overw
 Force sync with server
 
       git fetch origin master
-      git reset --hard FETCH_HEAD
+      git reset --hard $FETCH_HEAD
       git clean -df
 
 where 'master' is a branch name you want to sync
 
 ---------
 force clone specific commit
-        git clone  URL
-        cd  PROJECT_NAME
-        git reset --hard  SHA1
 
+      git clone  $URL
+      cd  $PROJECT_NAME
+      git reset --hard  $SHA1
 
+---------
 http://prepare.github.io/HTML-Renderer/
