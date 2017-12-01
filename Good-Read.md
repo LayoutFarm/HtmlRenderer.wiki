@@ -17,3 +17,14 @@ https://github.com/dotnet/corefx/issues/2020
 
 4) .NET Pcl on WinXP
  http://nicolaiarocci.com/taming-portable-class-libraries-and-net-framework-4/
+
+
+5) replace all #region in the code with whitespace !
+
+  Find with _regular expression_
+  
+    ^.*\#(end)*(:Wh)*region.*\n
+
+  replace with _white space_
+
+  (from https://stackoverflow.com/questions/1105442/how-to-disable-region-collapsing-or-expand-all-regions-in-visual-studio-vb-net) 
