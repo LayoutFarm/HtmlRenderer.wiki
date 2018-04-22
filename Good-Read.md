@@ -15,6 +15,13 @@ from http://kyleschaeffer.com/development/css-font-size-em-vs-px-vs-pt-vs
 https://github.com/dotnet/corefx/issues/2020
 
 
+
+---
+
+**Interesting topics**
+[The whole web at maximum FPS: How WebRender gets rid of jank](https://hacks.mozilla.org/2017/10/the-whole-web-at-maximum-fps-how-webrender-gets-rid-of-jank/) 
+ 
+
 4) .NET Pcl on WinXP
  http://nicolaiarocci.com/taming-portable-class-libraries-and-net-framework-4/
 
