@@ -37,5 +37,6 @@ https://github.com/dotnet/corefx/issues/2020
 ---
 
 **Interesting topics**
+
 [The whole web at maximum FPS: How WebRender gets rid of jank](https://hacks.mozilla.org/2017/10/the-whole-web-at-maximum-fps-how-webrender-gets-rid-of-jank/) 
  
