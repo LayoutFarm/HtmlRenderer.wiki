@@ -18,9 +18,6 @@ https://github.com/dotnet/corefx/issues/2020
 
 ---
 
-**Interesting topics**
-[The whole web at maximum FPS: How WebRender gets rid of jank](https://hacks.mozilla.org/2017/10/the-whole-web-at-maximum-fps-how-webrender-gets-rid-of-jank/) 
- 
 
 4) .NET Pcl on WinXP
  http://nicolaiarocci.com/taming-portable-class-libraries-and-net-framework-4/
@@ -35,3 +32,10 @@ https://github.com/dotnet/corefx/issues/2020
   replace with _white space_
 
   (from https://stackoverflow.com/questions/1105442/how-to-disable-region-collapsing-or-expand-all-regions-in-visual-studio-vb-net) 
+
+
+---
+
+**Interesting topics**
+[The whole web at maximum FPS: How WebRender gets rid of jank](https://hacks.mozilla.org/2017/10/the-whole-web-at-maximum-fps-how-webrender-gets-rid-of-jank/) 
+ 
