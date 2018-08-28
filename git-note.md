@@ -19,7 +19,7 @@ note: from source folder of HTML-Renderer
 5) To delete a local branch
 
      git branch -d the_local_branch
-
+ 
 -----
 from http://nvie.com/posts/a-successful-git-branching-model/
 
@@ -62,4 +62,72 @@ force clone specific commit
       git reset --hard  $SHA1
 
 ---------
-http://prepare.github.io/HTML-Renderer/
+from 
+http://stackoverflow.com/questions/4674226/does-github-keep-deleted-remote-branches-in-history-if-so-can-those-be-restore
+ 
+Yes, it's possible to restore a deleted branch from git.
+Find your Commit ID: Search for a branch using git reflog
+
+If you had the branch in your local git repo within the last 30 days, you may be able to find it in the reflog using the following:
+
+     git reflog
+
+Search for the branch name in the reflog and note the HEAD{x} point or the commit ID.
+Re-create the branch from the Reflog HEAD point:
+
+     git checkout -b branch_name HEAD@{27}
+
+Re-create the branch from the commit ID: Method 1
+
+You can checkout the commit ID and create a branch off of that commit point:
+
+     git checkout -b branch_name <commit id>
+
+Re-create the branch from the commit ID: Method 2
+
+     git branch <commit id>
+
+----
+Set Proxy
+
+http://stackoverflow.com/questions/783811/getting-git-to-work-with-a-proxy-server
+
+
+ 771
+down vote
+accepted
+	
+
+Command to use:
+
+    git config --global http.proxy http://proxyuser:proxypwd@proxy.server.com:8080
+
+    change proxyuser to your proxy user
+    change proxypwd to your proxy password
+    change proxy.server.com to the URL of your proxy server
+    change 8080 to the proxy port configured on your proxy server
+
+If you decide at any time to reset this proxy and work without proxy:
+
+Command to use:
+
+     git config --global --unset http.proxy
+
+Finally, to check the currently set proxy:
+
+     git config --global --get http.proxy
+
+
+-----
+ubutu 14.04 , add keyserver behide proxy,
+add  --keyserver-options http-proxy=<myProxy> 
+eg...
+
+sudo apt-key adv --keyserver-options http-proxy=<myProxy>  --keyserver ...
+
+---
+
+submodule 
+
+    see https://github.com/blog/2104-working-with-submodules
+ 
