@@ -131,3 +131,27 @@ submodule
 
     see https://github.com/blog/2104-working-with-submodules
  
+
+---
+
+git-clone-from-another-directory
+
+from https://stackoverflow.com/questions/21045061/git-clone-from-another-directory
+
+
+
+     cd /d c:\
+     git clone C:\folder1 folder2
+
+     From the documentation for git clone:
+
+    For local repositories, also supported by git natively, the following syntaxes may be used:
+
+    /path/to/repo.git/
+
+    file:///path/to/repo.git/
+
+    These two syntaxes are mostly equivalent, except the former implies --local option.
+
+
+
