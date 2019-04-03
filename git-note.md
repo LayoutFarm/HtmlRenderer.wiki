@@ -154,4 +154,28 @@ from https://stackoverflow.com/questions/21045061/git-clone-from-another-directo
     These two syntaxes are mostly equivalent, except the former implies --local option.
 
 
+---
+
+Cmake on mac :
+
+CMake error no CMAKE_C_COMPILER could be found using Xcode and GLFW
+
+
+see=> 
+https://stackoverflow.com/questions/41380900/cmake-error-no-cmake-c-compiler-could-be-found-using-xcode-and-glfw/41420653
+
+
+
+> Did you install Xcode and Xcode Commandline Tools?
+
+> xcode-select --install
+
+> If you have Xcode Commandline Tools installed, you should no longer be receiving the xcrun is missing error.
+
+> How did you install Cmake? Once you have ensured that Xcode Commandline Tools is installed, please completely remove Cmake from your system and reinstall it. You have a screwed up configuration. There are ways to debug and fix it without a clean install, but since you are new to this, it will be the easiest and lest frustrating way.
+
+> Failing that if you do have Xcode Commandline Tools installed, hstdt suggested trying this:
+
+> sudo xcode-select --reset
+
 
