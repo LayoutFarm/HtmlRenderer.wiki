@@ -179,3 +179,10 @@ https://stackoverflow.com/questions/41380900/cmake-error-no-cmake-c-compiler-cou
 > sudo xcode-select --reset
 
 
+-- 
+
+from https://teamtreehouse.com/community/git-commit-a-m-new-message-commits-all-changes-so-what-happens-when-i-just-type-git-commit-m-new-message
+
+git add -A
+
+git commit -m "some message"
