@@ -186,3 +186,11 @@ from https://teamtreehouse.com/community/git-commit-a-m-new-message-commits-all-
 git add -A
 
 git commit -m "some message"
+
+
+---
+Update a submodule to the latest commit
+
+(https://stackoverflow.com/questions/8191299/update-a-submodule-to-the-latest-commit)
+
+git submodule update --remote --merge
